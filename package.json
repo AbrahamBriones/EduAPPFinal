@@ -6,7 +6,7 @@
     },
     "displayName": "EduAPP",
     "dependencies": {
-        "cordova-android": "^7.1.4",
+        "cordova-android": "^14.0.1",
         "cordova-browser": "^5.0.4",
         "cordova-plugin-vibration": "3.1.1",
         "cordova-plugin-whitelist": "1.3.4"
